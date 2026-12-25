@@ -1,0 +1,25 @@
+# Vector Character Matrix
+
+> Vector Character Matrix is a vector character construction kit by Andrew Rybalko for desktop Adobe Illustrator. Each Character Set has 360+ editable poses linked through Dynamic Symbols.
+
+## Product and examples
+
+- [Official product website](https://vectorcharactermatrix.andrewr.online/) Overview, workflow, pose sheets and use cases.
+- [How Dynamic Symbols work](https://vectorcharactermatrix.andrewr.online/#features) Change artwork in a symbol definition to update linked parts across poses.
+- [Male and female pose sheets](https://vectorcharactermatrix.andrewr.online/#pose-library) Compare ten categories of character poses.
+- [Build a pose from a reference photo](https://vectorcharactermatrix.andrewr.online/#editable) Follow two examples in six stages.
+- [Use cases](https://vectorcharactermatrix.andrewr.online/#use-cases) See examples for stock illustration, mobile interfaces, animation, branding, presentations and games.
+- [Pricing](https://vectorcharactermatrix.andrewr.online/#pricing) Full Edition (both sets) costs USD 49. Male Character Set and Female Character Set each cost USD 25.
+- [Lava.Top product page](https://app.lava.top/products/343cb83e-3781-4f9e-84dd-cad66d7ab2cd) Official listing and purchase options.
+- [Product FAQ](https://vectorcharactermatrix.andrewr.online/#faq) Check compatibility and editing options.
+
+## Guides and licensing
+
+- [User guide](https://vectorcharactermatrix.andrewr.online/documentation.html) Edit symbols, change expressions, fit clothing and assemble a pose in 12 steps.
+- [Source file license and stock artwork](https://vectorcharactermatrix.andrewr.online/documentation.html#license) Check the purchase license before submitting stock artwork. Keep source files private.
+- [Download the free Illustrator demo](https://vectorcharactermatrix.andrewr.online/demo.html) The ZIP includes an Illustrator file with 15 editable poses, two character designs, demo props and a tutorial. No registration is required.
+
+## Author
+
+- [Andrew Rybalko](https://andrewr.online/)
+- [Illustration portfolio](https://stock.adobe.com/contributor/205371177/andrew_rybalko)

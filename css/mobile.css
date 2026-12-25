@@ -1,0 +1,253 @@
+/* Handheld layout. */
+/* Compact navigation */
+@media screen and (max-width: 1000px) {
+    .main-header #site-nav {
+        max-height: calc(100dvh - 106px);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+    .main-header .nav-toggle:hover {
+        background: var(--button-hover);
+        border-color: var(--primary-accent);
+        color: var(--link-color);
+        filter: none;
+        box-shadow: none;
+    }
+    .hero-section {
+        height: auto;
+        min-height: 100svh;
+    }
+    .hero-section .hero-inner {
+        height: auto;
+        min-height: 100svh;
+    }
+}
+/* Single-column layouts */
+@media screen and (max-width: 800px) {
+    .doc-page .doc-toc-toggle,
+    .doc-page .doc-toc .doc-toc-inner a:not(.cta-button) {
+        font-size: 1rem;
+        min-height: 44px;
+    }
+    .doc-page .doc-layout {
+        gap: 28px;
+    }
+    .doc-content ol.guide-steps {
+        padding-inline-start: 1rem;
+    }
+    .doc-content ol.guide-steps[start='10'] {
+        padding-inline-start: 1.5rem;
+    }
+    .doc-content :is(.guide-pair, .pose-instruction) > div:has(> .guide-steps) {
+        padding-inline-start: 0;
+    }
+    .doc-content .guide-pair,
+    .doc-content .pose-instruction,
+    .category-pair {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+    .category-pair .pose-sheet-label {
+        font-size: 1rem;
+    }
+    .main-footer .social-links {
+        gap: 4px;
+        flex-wrap: wrap;
+    }
+    .main-footer .social-link-item {
+        min-width: 44px;
+        min-height: 44px;
+        justify-content: center;
+    }
+    .main-footer .social-text {
+        font-size: 1rem;
+    }
+    .main-footer .footer-links {
+        gap: 0 18px;
+    }
+    .main-footer .footer-links > * {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        font-size: 1rem;
+    }
+    main .cta-button:not(.hero-video-play):not(.player-toggle):not(.player-fullscreen),
+    #pricing .pricing-card .pricing-cta,
+    #pricing-dialog .pricing-choice {
+        min-height: 50px;
+        font-size: 1rem;
+        line-height: 1.3;
+        white-space: normal;
+        text-align: center;
+    }
+    .pricing-dialog-close {
+        width: 44px;
+        height: 44px;
+        top: 2px;
+        right: 2px;
+    }
+    .pricing-picker-panel {
+        padding-top: 46px;
+    }
+    #pricing-dialog-description,
+    #pricing-dialog .pricing-dialog-note {
+        font-size: 1rem;
+    }
+    .section-heading > p:not(.eyebrow),
+    .card-content p,
+    .feature-text p,
+    .faq-list .faq-answer-text,
+    #pricing .pricing-features li,
+    .category-panel .category-text p,
+    .pose-examples,
+    .hero-section .hero-copy .lead {
+        font-size: 1rem;
+        line-height: 1.55;
+    }
+    .feature-text .eyebrow,
+    .hero-copy > .eyebrow,
+    .section-heading > .eyebrow,
+    .category-text .eyebrow {
+        font-size: 0.875rem;
+        line-height: 1.45;
+        letter-spacing: 0.035em;
+    }
+    .hero-visual .hero-video-caption,
+    .pose-workflow-gallery .pose-step-caption,
+    .doc-content .doc-figure figcaption,
+    .doc-content .guide-gallery figcaption,
+    .demo-page .demo-job figcaption,
+    .doc-content .gallery-position,
+    .pose-workflow-gallery .gallery-position {
+        font-size: 0.9375rem;
+        line-height: 1.5;
+    }
+    .faq-list summary {
+        padding-block: 10px;
+    }
+    .faq-list summary::before {
+        inset-block-start: calc(10px + 0.49em);
+    }
+    #pose-library .category-grid button {
+        white-space: normal;
+        font-size: 1rem;
+        padding: 10px 6px;
+        min-height: 52px;
+        line-height: 1.25;
+        text-wrap: balance;
+    }
+    #pose-library {
+        --pose-columns: 12;
+    }
+    .main-footer .container > p {
+        font-size: 0.9375rem;
+    }
+    .doc-content .doc-image-carousel .gallery-controls button {
+        width: 48px;
+        height: 46px;
+    }
+}
+/* Narrow content and controls */
+@media screen and (max-width: 650px) {
+    #pricing .pricing-grid,
+    .card-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .demo-copy .cta-button,
+    .feature-text .cta-button {
+        width: 100%;
+    }
+    .main-footer .footer-links {
+        width: 100%;
+        max-width: 420px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0 8px;
+    }
+    .main-footer .footer-links > * {
+        justify-content: center;
+    }
+    .main-footer .footer-links > :last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+    }
+    .main-footer .social-link-item:has(.social-text) {
+        flex-basis: 100%;
+    }
+    #image-dialog,
+    #video-dialog {
+        padding: 64px 10px 76px;
+    }
+    #image-dialog :is(.dialog-previous, .dialog-next) {
+        top: auto;
+        bottom: max(14px, env(safe-area-inset-bottom));
+        width: 52px;
+        height: 48px;
+    }
+    #image-dialog .dialog-previous {
+        left: calc(50% - 66px);
+    }
+    #image-dialog .dialog-next {
+        right: calc(50% - 66px);
+    }
+    #image-dialog #dialog-caption {
+        font-size: 1rem;
+        max-height: 25dvh;
+        overflow-y: auto;
+    }
+}
+/* Small phone spacing */
+@media screen and (max-width: 480px) {
+    .pose-examples {
+        grid-template-columns: 1fr;
+    }
+
+    .demo-page .form-card {
+        padding: 20px;
+    }
+}
+
+/* Phone typography and lists */
+@media screen and (max-width: 600px) {
+    .hero-section .hero-actions {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .hero-section .hero-inner {
+        padding-block: 108px 70px;
+        gap: 28px;
+    }
+    .hero-section .hero-copy h1 {
+        font-size: clamp(1.75rem, 9.2vw, 3.2rem);
+    }
+    .hero-section .hero-copy .lead {
+        margin-block: 14px 18px;
+        max-width: none;
+        font-size: 1.0625rem;
+    }
+    .matrix-proof li,
+    .hero-section .eyebrow {
+        text-wrap: pretty;
+    }
+    .hero-section .matrix-proof {
+        font-size: 1rem;
+        line-height: 1.45;
+        margin-top: 18px;
+        padding-left: 12px;
+    }
+    .hero-section .hero-stage {
+        width: min(100%, 430px);
+        flex: none;
+    }
+    /* The longer VCM name can wrap while the controls keep the shared header dimensions. */
+    .main-header .logo-container {
+        flex-shrink: 1;
+        min-width: 0;
+    }
+    .main-header .logo-icon {
+        flex: none;
+    }
+    .main-header .logo-text {
+        white-space: normal !important;
+        line-height: 1.12;
+    }
+}

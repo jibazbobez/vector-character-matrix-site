@@ -1,0 +1,6 @@
+# Crawl rules for vectorcharactermatrix.andrewr.online.
+# Public pages are open to search engines and AI crawlers.
+User-agent: *
+Allow: /
+
+Sitemap: https://vectorcharactermatrix.andrewr.online/sitemap.xml
